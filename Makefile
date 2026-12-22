@@ -13,10 +13,10 @@ format:
 	@uv run ruff format uk_modulus_check tests
 	@uv run ruff check --fix uk_modulus_check tests
 
-pyright:
-	@uv run pyright
+ty:
+	@uv run ty check
 
-lint: format pyright
+lint: format ty
 
 test:
 	@uv run pytest -vv --rootdir tests .
